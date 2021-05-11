@@ -1,6 +1,7 @@
 Welcome to the sdr_experiments wiki!
 
-For getting set up on Windows, see these links:
-- https://wiki.myriadrf.org/Gr-limesdr_Plugin_for_GNURadio
-- https://github.com/pothosware/PothosSDR/wiki
-- https://downloads.myriadrf.org/builds/PothosSDR/
+For getting set up on Windows, I recommend:
+1. Install GNURadio from: https://wiki.gnuradio.org/index.php/InstallingGR (which eventually takes you to the download page here: http://www.gcndevelopment.com/gnuradio/index.htm)
+2. Install (manually) the Gr-limesdr plugin for GNURadio from: https://wiki.myriadrf.org/Gr-limesdr_Plugin_for_GNURadio
+
+Alternatively, you could try using the Pothos SDR environment mentioned on the page in step 2. I didn't have any luck using that method though (GNURadio wouldn't recognize LimeSDR blocks, and I couldn't find the examples they mentioned)
